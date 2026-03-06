@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+    /*background-color: aquamarine; */
+    width: 1144px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+.navbar{
+    width: 100px;
+    height: 100px;
+    /* background-color: bisque; */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+
+}
+
+
+h1{
+    background-color: blue;
+}
